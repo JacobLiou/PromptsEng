@@ -5,14 +5,18 @@
 ## 玩法
 
 1. 你丢进来一条真实/假设的 prompt
-2. 我们用六要素模型做体检,用九种失败模式做诊断
+2. 我们用六要素模型做体检,用 18 种失败模式做诊断
 3. 得出改进版,沉淀为案例
+4. 定期收敛:新规律归并进方法论综合
 
 ## 分析方法
 
 **把 prompt 当作任务规格书**:Goal(目标)、Context(背景)、Constraints(约束)、Criteria(验收标准)、Output(输出形态)、Role(视角,可选)。每个字都要"做功"。
 
-分析框架详见 [docs/framework.md](docs/framework.md):六要素模型 + 九种失败模式。
+- [docs/framework.md](docs/framework.md):清单形态——六要素 + 18 种失败模式 + 26 条技巧
+- [docs/synthesis.md](docs/synthesis.md):结构形态——四族失败模式(意图/真相/尺度/机制)+ 五大机制(证据/边界/决策/对齐/外化)+ 使用手册
+
+**一句话:凡生成必验证,凡发挥必设界,凡决策必留人,凡理解必对齐,凡多轮必落盘。**
 
 ## 目录结构
 
@@ -20,7 +24,8 @@
 PromptsEng/
 ├── README.md              # 项目说明
 ├── docs/                  # 知识库(方法论、失败模式分类、结论)
-│   ├── framework.md       # 核心框架(六要素 + 九种失败模式)
+│   ├── framework.md       # 清单形态(六要素 + 18 失败模式 + 26 技巧)
+│   ├── synthesis.md       # 结构形态(四族 + 五机制 + 使用手册)
 │   └── case-studies/      # 案例分析(真实 prompt 的解剖)
 │       └── _template.md   # 案例分析标准模板
 ├── experiments/           # (暂存)可复现实验,待后续重启
