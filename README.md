@@ -32,7 +32,13 @@ PromptsEng/
 │   └── external/          # 外部参考资料(含中文翻译件)
 │       └── prompt-engineer-zh.md  # 微软 prompt-engineer 专家文档翻译
 ├── experiments/           # (暂存)可复现实验,待后续重启
-└── templates/             # 模板库(沉淀验证过的 prompt 模板)
+└── templates/             # 双语 prompt 模板库(从案例提取,可直接复制)
+    ├── README.md          # 语言选择规则 + 维护规则
+    ├── code-generation.md # 代码生成与修改(案例 009)
+    ├── bug-diagnosis.md   # Bug 诊断三步(案例 013/008)
+    ├── code-review.md     # Code Review(案例 019)
+    ├── documentation.md   # 文档撰写三步(案例 015)
+    └── research.md        # 市场调研两阶段(案例 003)
 ```
 
 ## 案例分析列表
@@ -56,3 +62,4 @@ PromptsEng/
 | 012 | 构建与测试 | 技巧:测试规格溯源、禁测试妥协、单变量修复循环、测试有效性审查;框架收敛性 +7 |
 | 013 | 确定性 Bug 诊断 | 技巧:症状诊断分离、二分定位、根因解释义务;框架收敛性 +8;路线图收官 |
 | 019 | Code Review | 技巧:审查焦点分离、模拟执行审查、意见分级可执行;框架收敛性 +9 |
+| 018 | 性能优化 | 技巧:性能基线先行、热点收益上限、优化收益量化;框架收敛性 +10;诊断/调试/优化同构 |
