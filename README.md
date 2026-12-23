@@ -13,8 +13,8 @@
 
 **把 prompt 当作任务规格书**:Goal(目标)、Context(背景)、Constraints(约束)、Criteria(验收标准)、Output(输出形态)、Role(视角,可选)。每个字都要"做功"。
 
-- [docs/framework.md](docs/framework.md):清单形态——六要素 + 18 种失败模式 + 26 条技巧
-- [docs/synthesis.md](docs/synthesis.md):结构形态——四族失败模式(意图/真相/尺度/机制)+ 五大机制(证据/边界/决策/对齐/外化)+ 使用手册
+- [docs/framework.md](docs/framework.md):清单形态——六要素 + 18 种失败模式 + 74 条技巧(含 token 层技巧 #70-74)
+- [docs/synthesis.md](docs/synthesis.md):结构形态(v0.3)——四族失败模式 + 五机制 + 双层模型(任务层 × token 层)+ 使用手册
 
 **一句话:凡生成必验证,凡发挥必设界,凡决策必留人,凡理解必对齐,凡多轮必落盘。**
 
