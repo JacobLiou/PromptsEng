@@ -32,13 +32,27 @@ PromptsEng/
 │   └── external/          # 外部参考资料(含中文翻译件)
 │       └── prompt-engineer-zh.md  # 微软 prompt-engineer 专家文档翻译
 ├── experiments/           # (暂存)可复现实验,待后续重启
-└── templates/             # 双语 prompt 模板库(从案例提取,可直接复制)
-    ├── README.md          # 语言选择规则 + 维护规则
-    ├── code-generation.md # 代码生成与修改(案例 009)
-    ├── bug-diagnosis.md   # Bug 诊断三步(案例 013/008)
-    ├── code-review.md     # Code Review(案例 019)
-    ├── documentation.md   # 文档撰写三步(案例 015)
-    └── research.md        # 市场调研两阶段(案例 003)
+└── templates/             # 双语 prompt 模板库(19 个,从案例提取,可直接复制)
+    ├── README.md          # 语言选择规则 + token 层注意 + 维护规则
+    ├── code-generation.md # 代码生成与修改(009)
+    ├── bug-diagnosis.md   # 确定性 Bug 三步(013)
+    ├── intermittent-bug.md# 偶发 Bug 调查(008)
+    ├── code-review.md     # Code Review(019)
+    ├── documentation.md   # 文档撰写三步(015)
+    ├── research.md        # 市场调研两阶段(003)
+    ├── project-onboarding.md # 陌生项目四阶段上手(002+001)
+    ├── requirements.md    # 需求分析(004)
+    ├── architecture-design.md # 概念建模与架构设计(005)
+    ├── task-breakdown.md  # 任务分解(006)
+    ├── architecture-analysis.md # 架构分析四阶段(010)
+    ├── refactoring.md     # 跨文件重构(011)
+    ├── build-test.md      # 构建与测试(012)
+    ├── multi-task.md      # 多任务协同(014)
+    ├── personalization.md # 个性自动化(016)
+    ├── security-audit.md  # 安全审计(017)
+    ├── performance.md     # 性能优化(018)
+    ├── data-pipeline.md   # 数据管道(020)
+    └── sysops.md          # 系统运维(021)
 ```
 
 ## 案例分析列表

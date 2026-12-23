@@ -25,6 +25,8 @@
 
 ## 模板清单
 
+### 高频五件套
+
 | 模板 | 来源案例 | 用途 |
 |------|---------|------|
 | [code-generation.md](code-generation.md) | 009 | 新功能生成 + 修改现有代码 |
@@ -32,6 +34,25 @@
 | [code-review.md](code-review.md) | 019 | PR 审查 |
 | [documentation.md](documentation.md) | 015 | 三步文档撰写 |
 | [research.md](research.md) | 003 | 市场地图 + 深度对标 |
+
+### 全量模板(按工作流)
+
+| 模板 | 来源案例 | 用途 |
+|------|---------|------|
+| [project-onboarding.md](project-onboarding.md) | 002 + 001 | 陌生/零文档项目四阶段上手 |
+| [requirements.md](requirements.md) | 004 | 定义问题(苏格拉底)+ 收敛 MVP |
+| [architecture-design.md](architecture-design.md) | 005 | 概念建模 → 架构设计 → 详细设计 |
+| [task-breakdown.md](task-breakdown.md) | 006 | 里程碑划分 + 任务分解(纵向切片) |
+| [intermittent-bug.md](intermittent-bug.md) | 008 | 偶发 bug:假设枚举/观测设计/置信度更新 |
+| [architecture-analysis.md](architecture-analysis.md) | 010 | 架构评价四阶段(尺子/事实/诊断/建议) |
+| [refactoring.md](refactoring.md) | 011 | 跨文件重构:安全网/小步计划/逐步执行 |
+| [build-test.md](build-test.md) | 012 | 测试生成/构建修复/测试审查 |
+| [multi-task.md](multi-task.md) | 014 | 多任务:编排/派发/合并审阅 |
+| [personalization.md](personalization.md) | 016 | 偏好提取/规则生成/规则审计 |
+| [security-audit.md](security-audit.md) | 017 | 安全审计(威胁模型+可利用性论证) |
+| [performance.md](performance.md) | 018 | 性能优化:基线/单变量/守卫 |
+| [data-pipeline.md](data-pipeline.md) | 020 | 数据管道(数据契约+质量断言) |
+| [sysops.md](sysops.md) | 021 | 运维操作四件套 |
 
 ## 维护规则
 
